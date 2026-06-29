@@ -1,0 +1,58 @@
+[
+  {
+    "id": "article-001",
+    "title": "关于个人成长的一些思考",
+    "excerpt": "在快速变化的时代，如何找到自己的节奏，保持持续成长？这篇文章分享了我在过去几年中的一些观察和思考。",
+    "tag": "思考",
+    "period": "recent",
+    "date": "2026-03-15",
+    "readTime": "8 分钟",
+    "cover": "",
+    "title_en": "Reflections on Personal Growth",
+    "excerpt_en": "How do you find your own pace and keep growing in a rapidly changing era? This article shares some of my observations and thoughts.",
+    "tag_en": "Thoughts",
+    "readTime_en": "8 min read"
+  },
+  {
+    "id": "article-002",
+    "title": "从零开始的技术探索之路",
+    "excerpt": "记录我从零开始学习技术的过程，包括遇到的困难、解决方案和一些关键的学习方法。",
+    "tag": "技术",
+    "period": "growth",
+    "date": "2025-11-20",
+    "readTime": "6 分钟",
+    "cover": "",
+    "title_en": "My Tech Journey from Scratch",
+    "excerpt_en": "Documenting my journey of learning technology from scratch, including challenges, solutions, and key learning methods.",
+    "tag_en": "Tech",
+    "readTime_en": "6 min read"
+  },
+  {
+    "id": "article-003",
+    "title": "大学时代的回顾与感悟",
+    "excerpt": "大学生活中那些看似普通却意义深远的时刻，以及它们如何塑造了现在的我。",
+    "tag": "生活",
+    "period": "growth",
+    "date": "2026-01-10",
+    "readTime": "5 分钟",
+    "cover": "",
+    "title_en": "Looking Back on College Years",
+    "excerpt_en": "Those seemingly ordinary yet profoundly meaningful moments in college life, and how they shaped who I am today.",
+    "tag_en": "Life",
+    "readTime_en": "5 min read"
+  },
+  {
+    "id": "article-004",
+    "title": "万字长文：我对未来的思考",
+    "excerpt": "关于未来发展方向、行业趋势和个人定位的深度思考，涵盖技术、教育和职业发展的多个维度。",
+    "tag": "思考",
+    "period": "recent",
+    "date": "2026-04-01",
+    "readTime": "15 分钟",
+    "cover": "",
+    "title_en": "Deep Dive: My Thoughts on the Future",
+    "excerpt_en": "In-depth reflections on future development directions, industry trends, and personal positioning across technology, education, and career.",
+    "tag_en": "Thoughts",
+    "readTime_en": "15 min read"
+  }
+]

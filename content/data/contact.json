@@ -1,0 +1,32 @@
+{
+  "items": [
+    {
+      "label": "抖音",
+      "icon": "douyin",
+      "url": "https://v.douyin.com/eYSlRmzy-F8/",
+      "value": "Somehao",
+      "label_en": "TikTok"
+    },
+    {
+      "label": "微信",
+      "icon": "wechat",
+      "url": "#",
+      "value": "xw248800",
+      "label_en": "WeChat"
+    },
+    {
+      "label": "GitHub",
+      "icon": "github",
+      "url": "https://github.com/je673917ac1855-ui",
+      "value": "GitHub",
+      "label_en": "GitHub"
+    },
+    {
+      "label": "邮箱",
+      "icon": "email",
+      "url": "mailto:je673917ac1855@gmail.com",
+      "value": "je673917ac1855@gmail.com",
+      "label_en": "Email"
+    }
+  ]
+}

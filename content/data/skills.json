@@ -1,0 +1,56 @@
+{
+  "skills": [
+    {
+      "title": "AI Agent 与业务自动化",
+      "short": "利用 AI Agent、AI Coding 和自动化工具，为个人品牌、创业者和中小企业搭建网站、应用、小程序与智能工作流，帮助业务减少重复劳动、提升执行效率。",
+      "detail": "我擅长将 AI Agent、AI 编程、自动化工具和数字化系统结合起来，根据不同业务场景搭建可落地的智能解决方案。服务内容包括 AI 网站开发、AI 应用搭建、小程序方案、自动化工作流设计、数据整理与任务自动执行等，帮助客户降低人工重复操作，提高业务响应速度和整体运营效率。",
+      "tags": "AI Agent / AI Coding / 网站开发 / 小程序方案 / 自动化工作流 / 业务系统搭建",
+      "audience": "个人品牌、自由职业者、创业者、中小企业、内容团队、电商团队、线下门店",
+      "icon": "bot",
+      "title_en": "AI Agents & Business Automation",
+      "short_en": "Build websites, apps, mini-programs, and smart workflows for personal brands, entrepreneurs, and SMEs using AI Agents, AI Coding, and automation tools.",
+      "detail_en": "I combine AI Agents, AI coding, automation tools, and digital systems to build practical intelligent solutions for different business scenarios. Services include AI website development, app building, mini-program solutions, automated workflow design, data processing, and task automation.",
+      "tags_en": "AI Agent / AI Coding / Web Dev / Mini Programs / Workflow Automation / Business Systems",
+      "audience_en": "Personal brands, freelancers, entrepreneurs, SMEs, content teams, e-commerce teams, stores"
+    },
+    {
+      "title": "内容生产与个人 IP 增长",
+      "short": "具备从内容定位、选题策划、拍摄运镜、视频剪辑、图片后期到账号运营的完整内容生产能力，帮助个人品牌建立持续输出和增长体系。",
+      "detail": "我拥有自媒体内容实践经验，能够独立完成从账号定位、内容策划、脚本构思、视频拍摄、运镜设计、剪辑包装、图片后期到发布运营的完整流程。相比单纯的视频剪辑，我更关注内容背后的传播逻辑、个人 IP 成长路径和商业转化价值，帮助个人或品牌建立稳定、专业且具备长期增长能力的内容体系。",
+      "tags": "个人 IP / 短视频策划 / 视频拍摄 / 运镜设计 / 视频剪辑 / 图片后期 / 自媒体运营",
+      "audience": "个人博主、知识博主、创业者、品牌主理人、本地商家、想做短视频账号的企业或个人",
+      "icon": "video",
+      "title_en": "Content Production & Personal IP Growth",
+      "short_en": "Full content production capabilities from content positioning, topic planning, filming, video editing, image post-production to account management.",
+      "detail_en": "I have hands-on self-media experience, able to independently handle the complete workflow from account positioning, content planning, scriptwriting, filming, camera design, editing, image post-production to publishing and operations.",
+      "tags_en": "Personal IP / Video Strategy / Filming / Camera Design / Video Editing / Image Post-Production / Social Media Ops",
+      "audience_en": "Bloggers, knowledge creators, entrepreneurs, brand managers, local businesses, anyone wanting short video accounts"
+    },
+    {
+      "title": "AI 生产力与数字化增长顾问",
+      "short": "面向企业、公司、工厂和团队，提供 AI 生产力优化、流程自动化、降本增效和数字化增长方案，帮助客户提升效率、降低成本并增强转化能力。",
+      "detail": "我可以根据企业、公司、工厂或团队的实际业务流程，分析其中低效、重复和可自动化的环节，并通过 AI 工具、工作流自动化、数字化系统、营销方案、网站或小程序等方式进行优化。我的目标不是单纯提供工具，而是帮助客户把不必要的重复劳动交给 AI 与系统处理，让团队把更多时间投入到更高价值的业务、销售、管理和客户服务中。",
+      "tags": "AI 生产力 / 降本增效 / 流程优化 / 工作流自动化 / 营销系统 / 数字化转型 / 企业效率提升",
+      "audience": "中小企业、工厂、传统门店、销售团队、运营团队、创业公司、需要提高效率的组织",
+      "icon": "chart",
+      "title_en": "AI Productivity & Digital Growth Consulting",
+      "short_en": "Provide AI productivity optimization, workflow automation, cost reduction, and digital growth solutions for enterprises, factories, and teams.",
+      "detail_en": "I analyze inefficient, repetitive, and automatable processes in your actual business workflows, and optimize them through AI tools, workflow automation, digital systems, marketing solutions, websites, or mini-programs.",
+      "tags_en": "AI Productivity / Cost Reduction / Process Optimization / Workflow Automation / Marketing Systems / Digital Transformation",
+      "audience_en": "SMEs, factories, traditional stores, sales teams, operations teams, startups"
+    },
+    {
+      "title": "跨语言沟通与国际服务",
+      "short": "具备中文与英文双语沟通能力，可支持客户项目交流、产品介绍、合作洽谈、基础商务沟通，以及面向海外客户或游客的服务场景。",
+      "detail": "我具备中文和英文双语沟通能力，能够在客户项目沟通、产品介绍、需求确认、合作洽谈和跨文化交流中提供支持。无论是面对国内客户、海外客户，还是涉及英文资料、国际项目、旅游导览、产品讲解等场景，我都可以作为沟通桥梁，帮助双方更清晰地理解需求、推进合作并提升服务体验。",
+      "tags": "中文沟通 / 英文沟通 / 客户交流 / 产品介绍 / 商务洽谈 / 跨文化沟通 / 海外导游服务",
+      "audience": "海外客户、外籍游客、跨境项目、出海品牌、国际交流场景、需要中英文沟通支持的客户",
+      "icon": "globe",
+      "title_en": "Cross-language Communication & International Services",
+      "short_en": "Bilingual Chinese-English communication skills for client project discussions, product introductions, cooperation negotiations, and business communication.",
+      "detail_en": "I have bilingual Chinese-English communication skills, able to support client project discussions, product introductions, requirement confirmation, cooperation negotiations, and cross-cultural exchanges.",
+      "tags_en": "Chinese Communication / English Communication / Client Relations / Product Intro / Business Negotiation / Cross-Cultural Communication",
+      "audience_en": "Overseas clients, international tourists, cross-border projects, overseas brands, international exchange scenarios"
+    }
+  ]
+}

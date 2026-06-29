@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>关于 | Somehao</title>
+  <link rel="stylesheet" href="css/variables.css">
+  <link rel="stylesheet" href="css/reset.css">
+  <link rel="stylesheet" href="css/layout.css">
+  <link rel="stylesheet" href="css/about.css">
+  <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body>
+  <nav class="nav" id="nav">
+    <div class="nav__inner">
+      <a href="index.html" class="nav__logo"><span>S</span>omehao</a>
+      <div class="nav__links">
+        <a href="index.html" class="nav__link">首页</a>
+        <a href="share.html" class="nav__link">分享</a>
+        <a href="about.html" class="nav__link active">关于</a>
+      </div>
+      <div class="nav__hamburger" id="hamburger" onclick="toggleMobile()">
+        <span></span><span></span><span></span>
+      </div>
+    </div>
+  </nav>
+  <div class="nav__mobile" id="mobileMenu">
+    <a href="index.html" onclick="closeMobile()">首页</a>
+    <a href="share.html" onclick="closeMobile()">分享</a>
+    <a href="about.html" onclick="closeMobile()">关于</a>
+  </div>
+
+  <main class="main">
+    <div class="about">
+      <div class="page-header" style="padding-left:0">
+        <h1 class="page-header__title">关于我</h1>
+        <p class="page-header__desc">一个持续学习和思考的人</p>
+      </div>
+
+      <div class="about__intro" id="aboutIntro">
+        <div class="about__avatar">
+          <img src="assets/images/avatar.jpg" alt="Somehao" onerror="this.parentElement.innerHTML='<div style=&quot;display:flex;align-items:center;justify-content:center;height:100%;font-size:3rem;color:var(--color-text-muted)&quot;>S</div>'">
+        </div>
+        <div class="about__bio">
+          <h2>Somehao</h2>
+          <p>你好！我是 Somehao，一个对世界充满好奇的人。</p>
+          <p>我相信记录和分享的力量。每一段经历、每一个想法，都值得被认真对待。这个网站是我的个人空间，用来记录我的思考、成长和创作。</p>
+          <p>在这里，你可以看到我的文章、作品。如果你也对这些话题感兴趣，欢迎通过首页底部的联系方式找到我。</p>
+          <div style="margin-top:var(--space-6)">
+            <a href="share.html" class="btn btn--primary">浏览分享</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="about__section">
+        <h3 class="about__section-title">经历时间线</h3>
+        <div class="about__timeline" id="aboutTimeline"></div>
+      </div>
+
+      <div class="about__section">
+        <h3 class="about__section-title">关于这个网站</h3>
+        <p style="color:var(--color-text-secondary);line-height:var(--line-height-relaxed)">
+          这个网站是我用来记录和分享的个人空间。主要内容包括我在不同时期的思考文章、个人经历回顾，以及一些项目和作品的展示。
+          <br><br>
+          网站使用纯 HTML/CSS/JavaScript 构建，追求简洁、快速、易维护。内容通过 Decap CMS 管理，可以随时在后台编辑和发布新内容。
+        </p>
+      </div>
+    </div>
+  </main>
+
+  <footer class="footer">
+    <div class="footer__inner">
+      <span class="footer__text">&copy; 2024 Somehao. All rights reserved.</span>
+      <div class="footer__links">
+        <a href="https://github.com/somehao" target="_blank">GitHub</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+  <script>
+    document.addEventListener('DOMContentLoaded', async function() {
+      try {
+        var res = await fetch('content/data/timeline.json');
+        var timeline = await res.json();
+        var container = document.getElementById('aboutTimeline');
+        container.innerHTML = timeline.map(function(item) {
+          return '<div class="about__timeline-item"><div class="about__timeline-date">' + item.period + '</div><div class="about__timeline-title">' + item.title + '</div></div>';
+        }).join('');
+      } catch(e) { console.error('Failed to load timeline:', e); }
+    });
+  </script>
+</body>
+</html>

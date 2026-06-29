@@ -1,0 +1,20 @@
+[
+  {
+    "id": "early",
+    "period": "2020 - 2022",
+    "title": "起步阶段",
+    "title_en": "Getting Started"
+  },
+  {
+    "id": "growth",
+    "period": "2022 - 2024",
+    "title": "成长期",
+    "title_en": "Growth Phase"
+  },
+  {
+    "id": "recent",
+    "period": "2024 - 至今",
+    "title": "现阶段",
+    "title_en": "Present"
+  }
+]
